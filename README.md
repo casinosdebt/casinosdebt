@@ -13,7 +13,9 @@
 
 [pt-hall-of-fans] is Biggest Fan of Lance (BGH-Forsaken)
 
-[@Bunny-town] is Bunnytown's Lance (forsaken) ! ݁ ˖Ი𐑼⋆ </details>
+[@Bunny-town] is Bunnytown's Lance (forsaken) ! ݁ ˖Ი𐑼⋆
+
+ [[I might be missing some but im lazy to look for them LMAO]] </details>
 
  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://visitorbadge.io/status?path=casinosdebt"><img src="https://api.visitorbadge.io/api/visitors?path=casinosdebt&label=prey%20caught&labelColor=%23000000&countColor=%23000000" /></a>
