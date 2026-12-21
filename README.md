@@ -9,11 +9,11 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[@THE-TEMPIST](https://github.com/THE-TEMPIST) CHRONICALLY ONLINE PLAYERSㅤ(AKA. ONLINE 24/7) and is The Tempest'sㅤLance (FORSAKEN)
 
-[@pt-fandom] is Lance .ᐟ.ᐟ
+[@pt-fandom](https://github.com/pt-fandom) is Lance .ᐟ.ᐟ
 
-[pt-hall-of-fans] is Biggest Fan of Lance (BGH-Forsaken)
+[pt-hall-of-fans](https://github.com/pt-hall-of-fans) is Biggest Fan of Lance (BGH-Forsaken)
 
-[@Bunny-town] is Bunnytown's Lance (forsaken) ! ݁ ˖Ი𐑼⋆
+[@Bunny-town](https://github.com/Bunny-town) is Bunnytown's Lance (forsaken) ! ݁ ˖Ი𐑼⋆
 
  [[I might be missing some but im lazy to look for them LMAO]] </details>
 
