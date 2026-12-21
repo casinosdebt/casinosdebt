@@ -3,9 +3,9 @@
 <details>
   <summary>nominations</summary> 
   
-[@pony-town-nominations] is pony town's LANCE (FORSAKEN)‼️
+[@pony-town-nominations](https://github.com/pony-town-nominations) is pony town's LANCE (FORSAKEN)‼️
   
-[pt-ship-nominations] as Ponytown's ⋆━ Lance & Itrapped! - Forsaken [with ace being itrapped]
+[@pt-ship-nominations] as Ponytown's ⋆━ Lance & Itrapped! - Forsaken [with ace being itrapped]
 
 [@THE-TEMPIST] CHRONICALLY ONLINE PLAYERSㅤ(AKA. ONLINE 24/7) and is The Tempest'sㅤLance (FORSAKEN)
 
