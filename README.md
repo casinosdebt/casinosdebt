@@ -61,9 +61,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; and shout out to buddies who dont have githubs!
 
 <details>
-<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp ⌖ - some screenshots with buddies<img width="322" height="243" alt="Screenshot 2026-12-20 at 2 22 11 PM" src="https://github.com/user-attachments/assets/9e6a190a-1a88-4e64-a0c2-3f37435b8e65" />
-<img width="191" height="122" alt="Screenshot 2026-09-25 at 7 48 40 PM" src="https://github.com/user-attachments/assets/a684376b-4bba-4106-883a-3e008cf5456a" />
-</summary><img width="603" height="401" alt="Screenshot 2026-09-25 at 8 26 10 PM" src="https://github.com/user-attachments/assets/82a470b0-9439-4873-be95-03a2314be6fb" />
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp ⌖ - some screenshots with buddies</summary>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+<img width="603" height="401" alt="Screenshot 2026-09-25 at 8 26 10 PM" src="https://github.com/user-attachments/assets/82a470b0-9439-4873-be95-03a2314be6fb" />
 <img width="396" height="404" alt="Screenshot 2026-09-27 at 5 19 22 PM" src="https://github.com/user-attachments/assets/35022e5d-abb2-4d6f-88bd-922634f566f2" />
 <img width="445" height="338" alt="Screenshot 2026-10-24 at 7 07 57 PM" src="https://github.com/user-attachments/assets/416177d5-7259-44c8-9408-c55bdce64684" />
 
@@ -71,6 +71,11 @@
 <img width="298" height="227" alt="Screenshot 2026-10-25 at 10 05 03 AM" src="https://github.com/user-attachments/assets/83ab2da0-7ab5-486d-9e0a-de2378233f5e" />
 
 <img width="525" height="355" alt="Screenshot 2026-12-21 at 5 35 32 PM" src="https://github.com/user-attachments/assets/2f0d35d4-b3c9-40c5-827b-effdb427438f" />
+
+
+<img width="596" height="313" alt="Screenshot 2026-12-20 at 2 47 01 PM" src="https://github.com/user-attachments/assets/93339e18-6c7f-432d-8903-15f37f962d39" />
+<img width="298" height="227" alt="Screenshot 2026-09-25 at 7 48 40 PM" src="https://github.com/user-attachments/assets/25528594-9769-4d76-90fd-c8a253f5a676" />
+
 
 
 
